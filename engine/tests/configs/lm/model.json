@@ -1,0 +1,14 @@
+{
+ "backend": "pytorch",
+ "model_module": "transformer",
+ "layer": 16,
+ "unit": 2048,
+ "att_unit": 512,
+ "embed_unit": 128,
+ "head": 8,
+ "dropout_rate": 0.0,
+ "att_dropout_rate": 0.0,
+ "emb_dropout_rate": 0.0,
+ "tie_weights": false,
+ "pos_enc": "none"
+}

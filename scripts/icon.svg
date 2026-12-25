@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+ <defs>
+  <radialGradient id="b" cx=".5" cy=".52" r=".62"><stop offset="0" stop-color="#0b2a3a"/><stop offset=".6" stop-color="#060d12"/><stop offset="1" stop-color="#030405"/></radialGradient>
+  <filter id="g" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation="20"/></filter>
+  <clipPath id="c"><rect x="100" y="100" width="824" height="824" rx="186"/></clipPath>
+ </defs>
+ <g clip-path="url(#c)"><rect x="100" y="100" width="824" height="824" fill="url(#b)"/>
+  <g stroke="#00F5FF" stroke-opacity=".07" stroke-width="2">
+   <path d="M203 100V924M306 100V924M409 100V924M512 100V924M615 100V924M718 100V924M821 100V924M100 203H924M100 306H924M100 409H924M100 512H924M100 615H924M100 718H924M100 821H924"/></g>
+ </g>
+ <rect x="101.500" y="101.500" width="821" height="821" rx="184" fill="none" stroke="#00F5FF" stroke-opacity=".28" stroke-width="3"/>
+ <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path id="o" d="M252 506C330 436 404 392 452 392C482 392 498 412 512 412C526 412 542 392 572 392C620 392 694 436 772 506C706 606 612 652 512 652C412 652 318 606 252 506Z" stroke="#00F5FF" stroke-width="34" opacity=".75" filter="url(#g)"/>
+  <path d="M252 506C330 436 404 392 452 392C482 392 498 412 512 412C526 412 542 392 572 392C620 392 694 436 772 506C706 606 612 652 512 652C412 652 318 606 252 506Z" stroke="#00F5FF" stroke-width="17" fill="#00F5FF" fill-opacity=".07"/>
+  <path d="M296 508C400 484 460 492 512 496C564 492 624 484 728 508" stroke="#fff" stroke-width="11"/>
+  <path d="M206 330V276H260M818 330V276H764M206 700V754H260M818 700V754H764" stroke="#fff" stroke-opacity=".7" stroke-width="8" stroke-linecap="square"/>
+ </g>
+ <g fill="#fff"><circle cx="252" cy="506" r="13"/><circle cx="772" cy="506" r="13"/><circle cx="452" cy="392" r="11"/><circle cx="572" cy="392" r="11"/><circle cx="512" cy="652" r="11"/><circle cx="358" cy="609" r="10"/><circle cx="666" cy="609" r="10"/></g>
+</svg>

@@ -1,0 +1,39 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = { };
+	objectVersion = 77;
+	objects = {
+		C1442AF7B193D0FBBEDDBA48 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 45465DB46D0AF38E8ECA8E57; };
+		20F5CBF346B9A2DA2B70FFEF /* Inter-Light.otf in Resources */ = {isa = PBXBuildFile; fileRef = DEEDCD1B429A2AD17950E56E; };
+		96EED2B4B89D9C7E5CAED715 /* Inter-Regular.otf in Resources */ = {isa = PBXBuildFile; fileRef = 1C89CD6F554281991883DCEE; };
+		1308E5AF447D6A7220907851 /* Inter-Thin.otf in Resources */ = {isa = PBXBuildFile; fileRef = 111B0B26D82B08E833795D37; };
+		16D3C055E60EA91CDE87ED09 /* JetBrainsMono-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = A25365697DB370449328B86B; };
+		45465DB46D0AF38E8ECA8E57 /* AppIcon.icns */ = {isa = PBXFileReference; path = "AppIcon.icns"; sourceTree = "<group>"; };
+		DEEDCD1B429A2AD17950E56E /* Inter-Light.otf */ = {isa = PBXFileReference; path = "Inter-Light.otf"; sourceTree = "<group>"; };
+		1C89CD6F554281991883DCEE /* Inter-Regular.otf */ = {isa = PBXFileReference; path = "Inter-Regular.otf"; sourceTree = "<group>"; };
+		111B0B26D82B08E833795D37 /* Inter-Thin.otf */ = {isa = PBXFileReference; path = "Inter-Thin.otf"; sourceTree = "<group>"; };
+		A25365697DB370449328B86B /* JetBrainsMono-Regular.ttf */ = {isa = PBXFileReference; path = "JetBrainsMono-Regular.ttf"; sourceTree = "<group>"; };
+		51570F093954B65F706F7C19 /* Info.plist */ = {isa = PBXFileReference; path = "Info.plist"; sourceTree = "<group>"; };
+		78B2C80CCBE11562A4EBA08F /* SILENT.entitlements */ = {isa = PBXFileReference; path = "SILENT.entitlements"; sourceTree = "<group>"; };
+		D2A57DC1D883FD21FB995169 /* SILENT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SILENT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD1943A9FD6D3D7EE1E6AF41 /* engine */ = {isa = PBXFileReference; lastKnownFileType = folder; path = engine; sourceTree = "<group>"; };
+		F2AB5FB218DA8B84623F4557 /* Sources */ = {isa = PBXFileSystemSynchronizedRootGroup; name = Sources; path = App/Sources; sourceTree = "<group>"; };
+		55B558C7EF820E6E00E5993B /* Resources */ = {isa = PBXGroup; children = ( 45465DB46D0AF38E8ECA8E57, DEEDCD1B429A2AD17950E56E, 1C89CD6F554281991883DCEE, 111B0B26D82B08E833795D37, A25365697DB370449328B86B, 51570F093954B65F706F7C19, 78B2C80CCBE11562A4EBA08F, ); name = Resources; path = App/Resources; sourceTree = "<group>"; };
+		86024CAD1E83101D97359D73 /* Products */ = {isa = PBXGroup; children = ( D2A57DC1D883FD21FB995169, ); name = Products; sourceTree = "<group>"; };
+		FAD58DE7366495DB4650CFEF = {isa = PBXGroup; children = ( F2AB5FB218DA8B84623F4557, 55B558C7EF820E6E00E5993B, AD1943A9FD6D3D7EE1E6AF41, 86024CAD1E83101D97359D73, ); sourceTree = "<group>"; };
+		1952A01898073D1E561B9B4F /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		0666F0ACDEED38D4CD9084AD /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = ( ); runOnlyForDeploymentPostprocessing = 0; };
+		00639C71BA1DBDE84DB84B3E /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ( C1442AF7B193D0FBBEDDBA48, 20F5CBF346B9A2DA2B70FFEF, 96EED2B4B89D9C7E5CAED715, 1308E5AF447D6A7220907851, 16D3C055E60EA91CDE87ED09, ); runOnlyForDeploymentPostprocessing = 0; };
+		6AA1E040C8B4607538970731 /* Copy engine */ = {isa = PBXShellScriptBuildPhase; alwaysOutOfDate = 1; buildActionMask = 2147483647; files = ( ); inputPaths = ( ); outputPaths = ( ); name = "Copy engine"; runOnlyForDeploymentPostprocessing = 0; shellPath = /bin/sh; shellScript = "rsync -a --delete --exclude tests --exclude __pycache__ --exclude .pytest_cache --exclude .venv \"$SRCROOT/engine\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/\"\n"; };
+		42AEFBAE01D2DFD981F7DA7D /* SILENT */ = {isa = PBXNativeTarget; buildConfigurationList = 161747EC4DC9F55F17601955; buildPhases = ( 1952A01898073D1E561B9B4F, 0666F0ACDEED38D4CD9084AD, 00639C71BA1DBDE84DB84B3E, 6AA1E040C8B4607538970731, ); buildRules = ( ); dependencies = ( ); fileSystemSynchronizedGroups = ( F2AB5FB218DA8B84623F4557, ); name = SILENT; productName = SILENT; productReference = D2A57DC1D883FD21FB995169; productType = "com.apple.product-type.application"; };
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {isa = PBXProject; attributes = { LastUpgradeCheck = 1600; }; buildConfigurationList = 288404204E3D452229308317; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = ( en, Base, ); mainGroup = FAD58DE7366495DB4650CFEF; productRefGroup = 86024CAD1E83101D97359D73; projectDirPath = ""; projectRoot = ""; targets = ( 42AEFBAE01D2DFD981F7DA7D, ); };
+		3CDAC1331EF6A1243647C629 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { ARCHS = "arm64"; CODE_SIGN_ENTITLEMENTS = "App/Resources/SILENT.entitlements"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = "Manual"; ENABLE_APP_SANDBOX = "NO"; ENABLE_HARDENED_RUNTIME = "NO"; ENABLE_USER_SCRIPT_SANDBOXING = "NO"; GENERATE_INFOPLIST_FILE = "NO"; INFOPLIST_FILE = "App/Resources/Info.plist"; MACOSX_DEPLOYMENT_TARGET = "14.0"; PRODUCT_BUNDLE_IDENTIFIER = "com.silent.app"; PRODUCT_NAME = "SILENT"; SDKROOT = "macosx"; SWIFT_VERSION = "5.0"; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; ONLY_ACTIVE_ARCH = "YES"; }; name = Debug; };
+		199FC212D80DFF02A6D3C85D /* Release */ = {isa = XCBuildConfiguration; buildSettings = { ARCHS = "arm64"; CODE_SIGN_ENTITLEMENTS = "App/Resources/SILENT.entitlements"; CODE_SIGN_IDENTITY = "-"; CODE_SIGN_STYLE = "Manual"; ENABLE_APP_SANDBOX = "NO"; ENABLE_HARDENED_RUNTIME = "NO"; ENABLE_USER_SCRIPT_SANDBOXING = "NO"; GENERATE_INFOPLIST_FILE = "NO"; INFOPLIST_FILE = "App/Resources/Info.plist"; MACOSX_DEPLOYMENT_TARGET = "14.0"; PRODUCT_BUNDLE_IDENTIFIER = "com.silent.app"; PRODUCT_NAME = "SILENT"; SDKROOT = "macosx"; SWIFT_VERSION = "5.0"; SWIFT_COMPILATION_MODE = "wholemodule"; }; name = Release; };
+		F76F2F5070883F96D43CA7E8 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = { }; name = Debug; };
+		4E275D5B35DE93CBAFEFB34F /* Release */ = {isa = XCBuildConfiguration; buildSettings = { }; name = Release; };
+		161747EC4DC9F55F17601955 = {isa = XCConfigurationList; buildConfigurations = ( 3CDAC1331EF6A1243647C629, 199FC212D80DFF02A6D3C85D, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		288404204E3D452229308317 = {isa = XCConfigurationList; buildConfigurations = ( F76F2F5070883F96D43CA7E8, 4E275D5B35DE93CBAFEFB34F, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

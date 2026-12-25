@@ -1,0 +1,73 @@
+/// Calibration sentences. The first 25 are the core session. The rest widen the mouth shapes
+/// covered: personal training improves with every extra clip.
+enum Prompts {
+    static func all(name: String) -> [String] {
+        let who = name.isEmpty ? "Alex" : name
+        return ["Hello, my name is \(who)."] + sentences
+    }
+
+    static let core = 25
+
+    private static let sentences = [
+        "How are you doing today?",
+        "Artificial intelligence is the future.",
+        "I want to communicate without speaking.",
+        "The quick brown fox jumps over the lazy dog.",
+        "What is the capital of Japan?",
+        "Please send me the file before the meeting.",
+        "I will call you back in five minutes.",
+        "Can you help me write an email to my professor?",
+        "We should probably leave before it gets dark.",
+        "My favourite food is rice with vegetables.",
+        "Give me five ideas for a new business.",
+        "She bought a blue umbrella on Monday morning.",
+        "Could you open the window, please?",
+        "I think we need more time to finish this.",
+        "The weather is much better than yesterday.",
+        "Where did you put the keys to the car?",
+        "Thank you very much for your help.",
+        "He works for a very large bank in Mumbai.",
+        "Let me know when you are ready to start.",
+        "That was the best film I have seen this year.",
+        "Turn off the lights when you leave the room.",
+        "Explain how a computer learns from examples.",
+        "I would like a cup of coffee without sugar.",
+        "Nobody knows what will happen next week.",
+        "Both of my brothers live far away from here.",
+        "Maybe we can meet at the library after lunch.",
+        "The price went up by twelve percent in March.",
+        "Remember to bring a photograph and a passport.",
+        "Why does the phone keep losing its battery?",
+        "They have been waiting for the bus since four.",
+        "Show me the messages I missed this morning.",
+        "A good leader listens before giving an answer.",
+        "Please move the meeting to Thursday afternoon.",
+        "Vegetables are cheaper at the village market.",
+        "I forgot my password, so I cannot sign in.",
+        "What time does the first train leave tomorrow?",
+        "The children were playing football in the park.",
+        "Write a short summary of this chapter for me.",
+        "Is there anything else you want me to do?",
+        "The fish was fresh, but the soup was too salty.",
+        "My sister teaches physics at a public school.",
+        "Everybody laughed when the chair suddenly broke.",
+        "Would you rather walk or take a taxi?",
+        "The judge asked both sides to speak slowly.",
+        "Open a new document and save it on the desktop.",
+        "It rained so heavily that the road was closed.",
+        "I am looking for a quiet place to work.",
+        "Which of these three shirts do you like most?",
+        "Our team finished the project ahead of schedule.",
+        "Push the big button and wait for the beep.",
+        "She has already paid for the flight and hotel.",
+        "Can we change the subject for a moment?",
+        "Health is more important than wealth.",
+        "The teacher gave everyone another chance.",
+        "How much does it cost to ship this package?",
+        "I usually wake up early and go for a run.",
+        "The bridge was built more than a century ago.",
+        "Do not forget to charge the camera tonight.",
+        "What do you think about the new plan?",
+        "There is a small problem with your order.",
+    ]
+}

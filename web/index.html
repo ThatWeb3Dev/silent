@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SILENT. Speak without making a sound.</title>
+<meta name="description" content="A Mac app that reads your lips through the camera and turns silent speech into text. Try the lip tracking in your browser.">
+<meta name="theme-color" content="#030405">
+<meta property="og:title" content="SILENT">
+<meta property="og:description" content="Speak without making a sound. Lip reading for the Mac, processed on your own computer.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><b>SILENT.</b><span>Visual Speech Intelligence</span></a>
+  <nav><a href="#install">Install</a><a href="#limits">Accuracy</a><a href="https://github.com/ThatWeb3Dev/silent">GitHub</a></nav>
+</header>
+
+<main id="top">
+<section class="stage" id="stage" aria-label="Live lip tracking">
+  <video id="video" playsinline muted hidden></video>
+  <canvas id="view" aria-hidden="true"></canvas>
+
+  <div class="intro" id="intro">
+    <svg viewBox="230 370 564 304" aria-hidden="true"><path class="o" d="M252 506C330 436 404 392 452 392C482 392 498 412 512 412C526 412 542 392 572 392C620 392 694 436 772 506C706 606 612 652 512 652C412 652 318 606 252 506Z"/><path class="i" d="M296 508C400 484 460 492 512 496C564 492 624 484 728 508"/></svg>
+    <h1>Speak without making a&nbsp;sound.</h1>
+    <p>SILENT is a Mac app that reads your lips and writes down what you mouth. Your browser can try the first half: finding and tracking your lips.</p>
+    <div class="row"><button id="start" class="go">Turn on camera</button><a class="btn" href="#install">Get the Mac app</a></div>
+    <p class="small" id="status" role="status">Video stays on this device. The microphone is never used.</p>
+  </div>
+
+  <div class="hud" id="hud" hidden>
+    <div class="modes" role="group" aria-label="View">
+      <button data-mode="camera" aria-pressed="true">Camera</button><button data-mode="mesh" aria-pressed="false">Mesh</button><button data-mode="mono" aria-pressed="false">Mono</button><button data-mode="holo" aria-pressed="false">Holo</button>
+    </div>
+    <dl class="panel">
+      <div><dt>Face</dt><dd id="m-face">Searching</dd></div>
+      <div><dt>Lips</dt><dd id="m-lips">Still</dd></div>
+      <div><dt>Movement</dt><dd id="m-move">0.000</dd></div>
+      <div><dt>Opening</dt><dd id="m-open">0.00</dd></div>
+      <div><dt>Light</dt><dd id="m-light">None</dd></div>
+      <div><dt>Head</dt><dd id="m-head">None</dd></div>
+      <div><dt>Tracking</dt><dd id="m-ms">0 ms</dd></div>
+    </dl>
+    <canvas id="lips" width="192" height="192" role="img" aria-label="Magnified view of your lips"></canvas>
+    <canvas id="wave" height="56" role="img" aria-label="Mouth movement over the last few seconds"></canvas>
+    <p class="say" id="say">Mouth something. The wave below is your lips, not sound.</p>
+    <button id="stop" class="btn">Turn off camera</button>
+  </div>
+</section>
+
+<section class="note">
+  <p>This page tracks lips. It does not read words. Reading needs a 250-million-parameter model that runs inside the Mac app.</p>
+</section>
+
+<section id="install" class="cols">
+  <div>
+    <h2>Install on your Mac</h2>
+    <p>You need Apple Silicon, macOS 14 or later, 5 GB of free space, and Apple's command line tools. The installer offers to add those if they are missing.</p>
+    <ol>
+      <li>Open <b>Terminal</b>. Press ⌘Space, type Terminal, press Return.</li>
+      <li>Paste this line and press Return.</li>
+      <li>Allow the camera, open Calibration, and teach it your lips.</li>
+    </ol>
+  </div>
+  <div class="term">
+    <pre id="cmd">mkdir -p ~/Applications/SILENT &amp;&amp; curl -L https://github.com/ThatWeb3Dev/silent/archive/refs/heads/main.tar.gz | tar xz --strip-components=1 -C ~/Applications/SILENT &amp;&amp; bash ~/Applications/SILENT/"Install SILENT.command"</pre>
+    <button id="copy" class="go">Copy</button>
+    <p class="small">It downloads the source, the AI libraries and a 1.2 GB model, then builds the app on your Mac. You can <a href="https://github.com/ThatWeb3Dev/silent">read the code</a> first.</p>
+  </div>
+</section>
+
+<section id="limits" class="cols">
+  <div>
+    <h2>How well it reads</h2>
+    <p>The model, Auto-AVSR, was trained on people speaking aloud. Its authors report about 19% of words wrong on a benchmark of TED talks.</p>
+    <p>Silent mouthing is harder. In <a href="https://github.com/Aryan3212/lip-reading-lab">another developer's test</a> on 30 words, the untrained model got 97% wrong. After training on 101 clips of that person, it got 13% wrong.</p>
+    <p>SILENT has no accuracy figure of its own yet. Calibration measures one for your lips.</p>
+  </div>
+  <div>
+    <h2>What leaves your Mac</h2>
+    <p>Lip reading runs on your computer and works offline after setup. Video is dropped once a sentence is read.</p>
+    <p>You can choose to save small crops of your mouth so the model can learn from them. They stay on your Mac until you delete them.</p>
+    <p>If you ask Claude or Gemini a question, only the text you confirm is sent.</p>
+  </div>
+</section>
+</main>
+
+<footer><p>The model weights are for research and non-commercial use. Face tracking by MediaPipe.</p><a href="https://github.com/ThatWeb3Dev/silent">Source on GitHub</a></footer>
+<script src="vendor/face_mesh.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
