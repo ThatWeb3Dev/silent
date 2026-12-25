@@ -2,6 +2,8 @@
 
 Speak without making a sound. SILENT watches your lips through the Mac's camera and turns what you mouth into English text. It has no microphone code, and lip reading works offline once installed.
 
+**Try the lip tracking in your browser:** https://silent-speech-xi.vercel.app (tracking only; reading words needs the Mac app)
+
 ## Before you start
 
 You need a Mac with Apple Silicon, macOS 14 or later, about 5 GB of free space, and an internet connection for the first install.
